@@ -1,0 +1,135 @@
+================================================================================
+        MEMBRA TRAINING STATISTICS WEB APP - INSTALLATION GUIDE
+================================================================================
+
+✅ PROJECT COMPLETE AND READY TO USE
+
+QUICK START
+-----------
+1. Open Terminal
+2. cd /Users/oleg.balandin/Desktop/work/membra_stats
+3. go run main.go
+4. Open http://localhost:8080 in your browser
+5. Enter your Membra API key and date range
+6. Click "Fetch Statistics"
+
+REQUIREMENTS
+-----------
+- Go 1.21 or higher (already installed on your system)
+- Valid Membra API key from https://dev.membra.fi/
+- Internet connection
+
+FILES INCLUDED
+-----------
+✓ main.go              - Full Go application (15 KB)
+✓ membra-stats        - Pre-built executable (8.4 MB)
+✓ go.mod              - Go module definition
+✓ README.md           - Complete documentation
+✓ QUICKSTART.md       - Quick start guide
+✓ API_REFERENCE.md    - API configuration details
+✓ PROJECT_SUMMARY.md  - Project overview
+✓ QUICK_REFERENCE.md  - Quick reference card
+✓ .gitignore          - Git configuration
+
+WHAT THE APP DOES
+-----------
+1. Accepts API key, start date, and end date
+2. Fetches training data from Membra API
+3. Fetches participant data from Membra API
+4. Filters trainings (excludes type "C")
+5. Groups participants by age
+6. Displays statistics:
+   - Total trainings (type ≠ "C")
+   - Total participants
+   - Breakdown by age group
+
+RUNNING THE APP
+-----------
+
+Method 1: Run from source (recommended for development)
+  cd /Users/oleg.balandin/Desktop/work/membra_stats
+  go run main.go
+
+Method 2: Run pre-built executable (recommended for production)
+  cd /Users/oleg.balandin/Desktop/work/membra_stats
+  ./membra-stats
+
+Method 3: Build new executable
+  cd /Users/oleg.balandin/Desktop/work/membra_stats
+  go build -o membra-stats
+  ./membra-stats
+
+Then open: http://localhost:8080
+
+GETTING YOUR API KEY
+-----------
+1. Visit https://dev.membra.fi/
+2. Log in with your Membra account
+3. Navigate to Settings → API Keys
+4. Copy your X-Api-Key value
+5. Paste it in the app
+
+FEATURES
+-----------
+✓ Beautiful responsive UI
+✓ Real-time data from Membra API
+✓ Automatic type "C" filtering
+✓ Age grouping for participants
+✓ Error handling and validation
+✓ Loading indicators
+✓ Mobile-friendly design
+✓ Default date range (last 30 days)
+
+BROWSER REQUIREMENTS
+-----------
+✓ Chrome/Edge/Firefox/Safari (modern versions)
+✓ JavaScript enabled
+✓ No additional plugins needed
+
+STOPPING THE APP
+-----------
+Press Ctrl+C in the terminal where the app is running
+
+TROUBLESHOOTING
+-----------
+Error: "Invalid API key"
+  → Verify API key at https://dev.membra.fi/
+  → Check key has proper permissions
+
+Error: "No data returned"
+  → Verify date range contains trainings
+  → Check trainings are not all type "C"
+
+Error: "Connection refused"
+  → Verify app is running (port 8080)
+  → Check firewall settings
+
+Error: "Date format error"
+  → Use YYYY-MM-DD format (e.g., 2024-01-15)
+
+DOCUMENTATION
+-----------
+For more information, see:
+  - README.md           → Complete guide with all features
+  - QUICKSTART.md       → Step-by-step instructions
+  - API_REFERENCE.md    → Membra API configuration
+  - QUICK_REFERENCE.md  → Quick lookup card
+
+SUPPORT
+-----------
+Membra API Support: https://dev.membra.fi/
+Go Documentation: https://golang.org/
+
+================================================================================
+                       APP IS READY TO USE!
+================================================================================
+
+Next steps:
+1. Get API key from https://dev.membra.fi/
+2. Run: go run main.go
+3. Open: http://localhost:8080
+4. Enter credentials and select date range
+5. Click "Fetch Statistics"
+
+Enjoy using the Membra Training Statistics Web App!
+
